@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yusan Tech Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>🛸 Yusan Dashboard</h1>
+            <button id="themeToggle" class="theme-toggle">
+                <span class="icon">🌙</span>
+            </button>
+        </header>
+
+        <main>
+            <!-- Cards Futuristas -->
+            <section class="cards">
+                <div class="card">
+                    <h2>⚡ Rendimiento</h2>
+                    <p>Monitorea métricas de CPU, memoria y consumo en tiempo real.</p>
+                </div>
+                <div class="card">
+                    <h2>🛡️ Seguridad</h2>
+                    <p>Analiza vulnerabilidades y protege tu sistema automáticamente.</p>
+                </div>
+                <div class="card">
+                    <h2>📊 Estadísticas</h2>
+                    <p>Visualiza datos y tendencias con gráficos interactivos.</p>
+                </div>
+            </section>
+
+            <!-- Sección de Código Futurista -->
+            <section class="code-sample card">
+                <h2>Ejemplo de Código</h2>
+                <pre><code>// Alternar Modo Oscuro/Claro
+const toggleTheme = () => {
+    document.body.classList.toggle('dark-mode');
+    localStorage.setItem('theme',
+        document.body.classList.contains('dark-mode') ? 'dark' : 'light'
+    );
+};</code></pre>
+            </section>
+
+            <!-- Sección de Estadísticas Futuristas -->
+            <section class="stats">
+                <div class="stat-card">
+                    <h3>99%</h3>
+                    <p>Uptime</p>
+                </div>
+                <div class="stat-card">
+                    <h3>85%</h3>
+                    <p>Rendimiento</p>
+                </div>
+                <div class="stat-card">
+                    <h3>🚀</h3>
+                    <p>Implementación</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Haz clic en el ícono superior para alternar entre modo oscuro y claro.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
